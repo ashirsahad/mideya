@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Rad Consultancy - UAE Business Hub",
+  "description": "An AI-powered business setup platform for the UAE, featuring service catalogs, document management, and a real-time voice consultant assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
