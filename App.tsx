@@ -7,6 +7,7 @@ import Dashboard from './components/Dashboard';
 import Chat from './components/Chat';
 import ServiceCatalog from './components/ServiceCatalog';
 import DocumentVault from './components/DocumentVault';
+import AccountingDashboard from './components/accounting/AccountingDashboard';
 import { User } from './types';
 
 const App: React.FC = () => {
@@ -50,6 +51,10 @@ const App: React.FC = () => {
         <Route 
           path="/documents" 
           element={user ? <DocumentVault /> : <Navigate to="/login" />} 
+        />
+        <Route 
+          path="/accounting" 
+          element={user ? <AccountingDashboard /> : <Navigate to="/login" />} 
         />
         <Route path="*" element={<Navigate to="/" />} />
       </Routes>
