@@ -44,6 +44,7 @@ const Dashboard: React.FC<DashboardProps> = ({ user, onLogout }) => {
     { label: 'Visas', icon: <Users size={18} />, path: '/visas' },
     { label: 'VAT Filings', icon: <Receipt size={18} />, path: '/tax' },
     { label: 'Corporate Tax', icon: <Landmark size={18} />, path: '/tax' },
+    { label: 'Accounting & VAT', icon: <Receipt size={18} />, path: '/accounting' },
     { label: 'Document Vault', icon: <FolderLock size={18} />, path: '/documents' },
     { label: 'Billing', icon: <CreditCard size={18} />, path: '/billing' },
     { label: 'Settings', icon: <Settings size={18} />, path: '/settings' },
@@ -75,8 +76,8 @@ const Dashboard: React.FC<DashboardProps> = ({ user, onLogout }) => {
               </button>
             ))}
             <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mt-6 mb-4 px-2">Compliance</p>
-            {navItems.slice(4, 6).map((item) => (
-              <button key={item.label} className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all font-medium text-sm">
+            {navItems.slice(4, 7).map((item) => (
+              <button key={item.label} onClick={() => item.path && navigate(item.path)} className="w-full flex items-center gap-3 px-4 py-3 rounded-xl text-slate-600 hover:bg-slate-50 transition-all font-medium text-sm">
                 {item.icon} {item.label}
               </button>
             ))}
